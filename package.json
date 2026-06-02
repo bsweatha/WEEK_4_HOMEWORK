@@ -28,5 +28,10 @@
     "nodemon": "^3.1.10",
     "supertest": "^7.1.1",
     "vitest": "^3.2.3"
+  },
+  "config": {
+    "mongodbMemoryServer": {
+      "version": "7.0.9"
+    }
   }
 }
